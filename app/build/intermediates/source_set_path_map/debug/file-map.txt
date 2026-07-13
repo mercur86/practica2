@@ -1,0 +1,58 @@
+com.practica.todoapp-core-1.12.0-0 C:\Users\Soporte\.gradle\caches\transforms-3\05365192e8c93a127ae620124358980f\transformed\core-1.12.0\res
+com.practica.todoapp-lifecycle-runtime-compose-2.7.0-1 C:\Users\Soporte\.gradle\caches\transforms-3\086599aa7b9d6f2f6fba17f89c309aae\transformed\lifecycle-runtime-compose-2.7.0\res
+com.practica.todoapp-ui-tooling-data-release-2 C:\Users\Soporte\.gradle\caches\transforms-3\142250468fabfa8bcb0e22f3d04c3b1b\transformed\ui-tooling-data-release\res
+com.practica.todoapp-ui-unit-release-3 C:\Users\Soporte\.gradle\caches\transforms-3\2508fee158ccd44813caf9f9e5f82bc5\transformed\ui-unit-release\res
+com.practica.todoapp-core-runtime-2.2.0-4 C:\Users\Soporte\.gradle\caches\transforms-3\252b688098bf2657d782684bf6b37c73\transformed\core-runtime-2.2.0\res
+com.practica.todoapp-lifecycle-viewmodel-2.7.0-5 C:\Users\Soporte\.gradle\caches\transforms-3\27fffcffbc8070378c9ce31fe8f59dec\transformed\lifecycle-viewmodel-2.7.0\res
+com.practica.todoapp-ui-tooling-preview-release-6 C:\Users\Soporte\.gradle\caches\transforms-3\2a0e4b3c38e51cbed7cb49a6c741d44e\transformed\ui-tooling-preview-release\res
+com.practica.todoapp-work-runtime-2.9.0-7 C:\Users\Soporte\.gradle\caches\transforms-3\2bd553ea6212e987323af6bea1aa1554\transformed\work-runtime-2.9.0\res
+com.practica.todoapp-activity-compose-1.8.2-8 C:\Users\Soporte\.gradle\caches\transforms-3\2c7616037ba1065851970ca14c541569\transformed\activity-compose-1.8.2\res
+com.practica.todoapp-savedstate-1.2.1-9 C:\Users\Soporte\.gradle\caches\transforms-3\309c05ea582d94d01c6ee988cfa77b91\transformed\savedstate-1.2.1\res
+com.practica.todoapp-customview-poolingcontainer-1.0.0-10 C:\Users\Soporte\.gradle\caches\transforms-3\33d77efa15d2e2613ac115a20b5c6307\transformed\customview-poolingcontainer-1.0.0\res
+com.practica.todoapp-animation-release-11 C:\Users\Soporte\.gradle\caches\transforms-3\3726089d30f5c79da1c4fd6010b9f19a\transformed\animation-release\res
+com.practica.todoapp-material-ripple-release-12 C:\Users\Soporte\.gradle\caches\transforms-3\3aa05ef917c88abde2a0df721e674664\transformed\material-ripple-release\res
+com.practica.todoapp-lifecycle-livedata-core-2.7.0-13 C:\Users\Soporte\.gradle\caches\transforms-3\3dfeffd36e8b2cb5f39020000d0e42ba\transformed\lifecycle-livedata-core-2.7.0\res
+com.practica.todoapp-ui-test-manifest-1.6.3-14 C:\Users\Soporte\.gradle\caches\transforms-3\404dba26f8f78b1cf19e59fd01240a31\transformed\ui-test-manifest-1.6.3\res
+com.practica.todoapp-annotation-experimental-1.4.0-15 C:\Users\Soporte\.gradle\caches\transforms-3\41de2c1b11eb407e9b5fd7531b4c4f21\transformed\annotation-experimental-1.4.0\res
+com.practica.todoapp-lifecycle-viewmodel-compose-2.7.0-16 C:\Users\Soporte\.gradle\caches\transforms-3\469ffc9edc2bae9ad6983c255714c7d0\transformed\lifecycle-viewmodel-compose-2.7.0\res
+com.practica.todoapp-runtime-saveable-release-17 C:\Users\Soporte\.gradle\caches\transforms-3\4a3d68ca48c34bb7b29bc0df1bda4e9d\transformed\runtime-saveable-release\res
+com.practica.todoapp-lifecycle-runtime-ktx-2.7.0-18 C:\Users\Soporte\.gradle\caches\transforms-3\4aae9911e679b41eaa6b5a36e359b947\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.practica.todoapp-lifecycle-viewmodel-savedstate-2.7.0-19 C:\Users\Soporte\.gradle\caches\transforms-3\5534b4ac55b208a1b05072588e5f5672\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.practica.todoapp-lifecycle-runtime-2.7.0-20 C:\Users\Soporte\.gradle\caches\transforms-3\56a17571f823274c2af15e7dde5c3b9a\transformed\lifecycle-runtime-2.7.0\res
+com.practica.todoapp-runtime-release-21 C:\Users\Soporte\.gradle\caches\transforms-3\606629163a2e17a76cdf711663168f2a\transformed\runtime-release\res
+com.practica.todoapp-sqlite-framework-2.4.0-22 C:\Users\Soporte\.gradle\caches\transforms-3\6295552184921b12935fe6393906872f\transformed\sqlite-framework-2.4.0\res
+com.practica.todoapp-material-icons-extended-release-23 C:\Users\Soporte\.gradle\caches\transforms-3\639cb9f7e2a9ff6fcad7cb7e11f53b2c\transformed\material-icons-extended-release\res
+com.practica.todoapp-sqlite-2.4.0-24 C:\Users\Soporte\.gradle\caches\transforms-3\6728ff84a12097cb2075f97adb509f3b\transformed\sqlite-2.4.0\res
+com.practica.todoapp-room-ktx-2.6.1-25 C:\Users\Soporte\.gradle\caches\transforms-3\6b881cca6159bc416e48bf3e46349dc1\transformed\room-ktx-2.6.1\res
+com.practica.todoapp-profileinstaller-1.3.0-26 C:\Users\Soporte\.gradle\caches\transforms-3\711a527c07c5d7f146ab93115698532f\transformed\profileinstaller-1.3.0\res
+com.practica.todoapp-foundation-layout-release-27 C:\Users\Soporte\.gradle\caches\transforms-3\82745c0fbe1c1d52e2aae45320ab2393\transformed\foundation-layout-release\res
+com.practica.todoapp-activity-ktx-1.8.2-28 C:\Users\Soporte\.gradle\caches\transforms-3\904b63528a5c0793d2b6fe10e89097a6\transformed\activity-ktx-1.8.2\res
+com.practica.todoapp-work-runtime-ktx-2.9.0-29 C:\Users\Soporte\.gradle\caches\transforms-3\910becc43a4494fbd4a71b8607382156\transformed\work-runtime-ktx-2.9.0\res
+com.practica.todoapp-ui-tooling-release-30 C:\Users\Soporte\.gradle\caches\transforms-3\9b2427a65f6e34e7934577cc09da1a58\transformed\ui-tooling-release\res
+com.practica.todoapp-ui-text-release-31 C:\Users\Soporte\.gradle\caches\transforms-3\9fe6e2ff78f5919a6c15c3624baab7e1\transformed\ui-text-release\res
+com.practica.todoapp-ui-util-release-32 C:\Users\Soporte\.gradle\caches\transforms-3\a6a2be57d9e6015797ef634a7e994949\transformed\ui-util-release\res
+com.practica.todoapp-core-ktx-1.12.0-33 C:\Users\Soporte\.gradle\caches\transforms-3\acdb17279b5f376ade4cda4554d3f1a6\transformed\core-ktx-1.12.0\res
+com.practica.todoapp-lifecycle-process-2.7.0-34 C:\Users\Soporte\.gradle\caches\transforms-3\b5aa617bebe5bc4c2ae6066dd8ccfdbb\transformed\lifecycle-process-2.7.0\res
+com.practica.todoapp-emoji2-1.3.0-35 C:\Users\Soporte\.gradle\caches\transforms-3\b6f178862473c4a857126cf1f271810c\transformed\emoji2-1.3.0\res
+com.practica.todoapp-ui-geometry-release-36 C:\Users\Soporte\.gradle\caches\transforms-3\b921325ef421c807d73cf8f3c5c21425\transformed\ui-geometry-release\res
+com.practica.todoapp-material-release-37 C:\Users\Soporte\.gradle\caches\transforms-3\ba53c3730d44e0577690f5877dcb8ce7\transformed\material-release\res
+com.practica.todoapp-lifecycle-viewmodel-ktx-2.7.0-38 C:\Users\Soporte\.gradle\caches\transforms-3\bb15a68eaa27a702c74c411b29cd3dab\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.practica.todoapp-room-runtime-2.6.1-39 C:\Users\Soporte\.gradle\caches\transforms-3\c2cd43fde83dd9a1a88da93eb036147e\transformed\room-runtime-2.6.1\res
+com.practica.todoapp-foundation-release-40 C:\Users\Soporte\.gradle\caches\transforms-3\c5673d9539f9c04f50afb6d9b080e31b\transformed\foundation-release\res
+com.practica.todoapp-material3-release-41 C:\Users\Soporte\.gradle\caches\transforms-3\c6f4eeae49c82f9cdc550fd1700d74e6\transformed\material3-release\res
+com.practica.todoapp-ui-graphics-release-42 C:\Users\Soporte\.gradle\caches\transforms-3\c79749994191f1ed044f4acb13cecdf7\transformed\ui-graphics-release\res
+com.practica.todoapp-animation-core-release-43 C:\Users\Soporte\.gradle\caches\transforms-3\d317c4e2270907d27cde1d82190a8df0\transformed\animation-core-release\res
+com.practica.todoapp-lifecycle-livedata-core-ktx-2.7.0-44 C:\Users\Soporte\.gradle\caches\transforms-3\d64b0c791d6e535a5ddaa802b13ee659\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.practica.todoapp-lifecycle-livedata-2.7.0-45 C:\Users\Soporte\.gradle\caches\transforms-3\d967a84d41ba3aa022a0892df2e835c1\transformed\lifecycle-livedata-2.7.0\res
+com.practica.todoapp-ui-release-46 C:\Users\Soporte\.gradle\caches\transforms-3\dc412b485e6023281c1b2ef58f5a08d9\transformed\ui-release\res
+com.practica.todoapp-activity-1.8.2-47 C:\Users\Soporte\.gradle\caches\transforms-3\e013323023ae21a52cd28e6dfc69827b\transformed\activity-1.8.2\res
+com.practica.todoapp-savedstate-ktx-1.2.1-48 C:\Users\Soporte\.gradle\caches\transforms-3\e212d6daf7437ae4cee342febb5553a2\transformed\savedstate-ktx-1.2.1\res
+com.practica.todoapp-material-icons-core-release-49 C:\Users\Soporte\.gradle\caches\transforms-3\f77f7b9b11172100cb0174aa572a5aa9\transformed\material-icons-core-release\res
+com.practica.todoapp-startup-runtime-1.1.1-50 C:\Users\Soporte\.gradle\caches\transforms-3\f8cb9787eceb83514347ac70f11d88ce\transformed\startup-runtime-1.1.1\res
+com.practica.todoapp-lifecycle-service-2.7.0-51 C:\Users\Soporte\.gradle\caches\transforms-3\fc2f858c1337fd7d491c03ef4c193af0\transformed\lifecycle-service-2.7.0\res
+com.practica.todoapp-resValues-52 C:\Users\Soporte\Documents\ALEXIS\maestria\practica 2\app\build\generated\res\resValues\debug
+com.practica.todoapp-packageDebugResources-53 C:\Users\Soporte\Documents\ALEXIS\maestria\practica 2\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.practica.todoapp-packageDebugResources-54 C:\Users\Soporte\Documents\ALEXIS\maestria\practica 2\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.practica.todoapp-merged_res-55 C:\Users\Soporte\Documents\ALEXIS\maestria\practica 2\app\build\intermediates\merged_res\debug
+com.practica.todoapp-debug-56 C:\Users\Soporte\Documents\ALEXIS\maestria\practica 2\app\src\debug\res
+com.practica.todoapp-main-57 C:\Users\Soporte\Documents\ALEXIS\maestria\practica 2\app\src\main\res
