@@ -148,11 +148,9 @@ app/src/main/java/com/practica/todoapp/
 
 ## Capturas de pantalla
 
-*(Agregar capturas mostrando el modo online y el banner offline)*
-
 | Online | Offline |
 |--------|---------|
-| ![Online](screenshots/online.png) | ![Offline](screenshots/offline.png) |
+| ![Online](app/src/main/assets/screenshots/online.png) | ![Offline](app/src/main/assets/screenshots/offline.png) |
 
 ## Licencia
 
